@@ -40,3 +40,12 @@ vim.g.editorconfig = true
 
 
 vim.o.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
+
+-- Neovim 0.12 auto-starts treesitter for markdown but the bundled parser has
+-- a nil-node bug. Stop it and let markview handle rendering instead.
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "markdown" },
+  callback = function()
+    vim.treesitter.stop()
+  end,
+})

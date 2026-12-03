@@ -14,7 +14,7 @@ return {
                     }
                 },
             })
-            vim.cmd("colorscheme nightfox")
+            -- vim.cmd("colorscheme nightfox")
         end
     },
 
@@ -94,7 +94,7 @@ return {
                 italic = {
                     strings = false,
                     emphasis = false,
-                    comments = false,
+                    comments = true,
                     folds = false,
                     operators = false,
                 },
@@ -111,7 +111,9 @@ return {
                 },
                 dim_inactive = false,
                 transparent_mode = true,
+
             })
+        vim.cmd("colorscheme gruvbox")
         end,
     },
     -- NOTE: Kanagwa

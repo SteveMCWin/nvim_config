@@ -95,7 +95,7 @@ return {
             settings = {
                 Lua = {
                     diagnostics = {
-                        globals = { "vim" },
+                        globals = { "vim", "hl" },
                     },
                     completion = {
                         callSnippet = "Replace",
@@ -104,6 +104,8 @@ return {
                         library = {
                             [vim.fn.expand("$VIMRUNTIME/lua")] = true,
                             [vim.fn.stdpath("config") .. "/lua"] = true,
+                            -- Hyprland lua config API (hl.*), ships with hyprland
+                            ["/usr/share/hypr/stubs"] = true,
                         },
                     },
                 },
@@ -175,6 +177,10 @@ return {
         }
 
         vim.lsp.config['terraformls'] = {
+            capabilities = capabilities,
+        }
+
+        vim.lsp.config['omnisharp'] = {
             capabilities = capabilities,
         }
 

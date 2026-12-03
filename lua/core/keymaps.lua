@@ -20,6 +20,8 @@ vim.keymap.set("n", "<Esc>", ":nohl<CR>", { desc = "Clear search highlight", sil
 
 vim.keymap.set("n", "<leader>fm", vim.lsp.buf.format)
 
+vim.keymap.set("n", "<leader>y", vim.diagnostic.open_float)
+
 vim.keymap.set("n", "x", '"_x', opts)
 
 vim.api.nvim_create_autocmd("TextYankPost", {
