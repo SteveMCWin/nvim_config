@@ -95,7 +95,7 @@ return {
             settings = {
                 Lua = {
                     diagnostics = {
-                        globals = { "vim", "hl" },
+                        globals = { "vim" },
                     },
                     completion = {
                         callSnippet = "Replace",
@@ -104,8 +104,6 @@ return {
                         library = {
                             [vim.fn.expand("$VIMRUNTIME/lua")] = true,
                             [vim.fn.stdpath("config") .. "/lua"] = true,
-                            -- Hyprland lua config API (hl.*), ships with hyprland
-                            ["/usr/share/hypr/stubs"] = true,
                         },
                     },
                 },
@@ -124,15 +122,7 @@ return {
             capabilities = capabilities,
         }
 
-        vim.lsp.config['hyprls'] = {
-            capabilities = capabilities,
-        }
-
         vim.lsp.config['cmake'] = {
-            capabilities = capabilities,
-        }
-
-        vim.lsp.config['gdscript'] = {
             capabilities = capabilities,
         }
 
@@ -180,7 +170,20 @@ return {
             capabilities = capabilities,
         }
 
-        vim.lsp.config['omnisharp'] = {
+        vim.lsp.config['helm_ls'] = {
+            capabilities = capabilities,
+        }
+
+        vim.lsp.config['ansiblels'] = {
+            capabilities = capabilities,
+        }
+
+        vim.lsp.config['docker_compose_language_service'] = {
+            capabilities = capabilities,
+        }
+
+        -- Jenkinsfile (Groovy). Needs Java on PATH.
+        vim.lsp.config['groovyls'] = {
             capabilities = capabilities,
         }
 

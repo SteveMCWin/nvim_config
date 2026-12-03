@@ -16,23 +16,23 @@ return {
                 "cpp",
                 "cmake",
                 "c",
-                "glsl",
-                "gdscript",
-                "gdshader",
-                "godot_resource",
                 "lua",
                 "markdown",
                 "markdown_inline",
                 "bash",
                 "vim",
                 "vimdoc",
-                "typst",
                 "python",
-                "wgsl",
+                "yaml",
+                "hcl",
+                "terraform",
+                "dockerfile",
+                "helm",
+                "groovy",
             })
 
             vim.treesitter.language.register("bash", "sh")
-            vim.treesitter.language.register("godot_resource", "gdresource")
+            vim.treesitter.language.register("yaml", { "yaml.ansible", "yaml.docker-compose" })
 
             local highlight_disabled = { markdown = true }
 

@@ -27,7 +27,7 @@ return {
                         enable_livepreview = true,
                         persist = {
                             enabled = true,
-                            path = vim.fn.stdpath("config") .. "lua/colorscheme.lua",
+                            path = vim.fn.stdpath("config") .. "/lua/colorscheme.lua",
                         },
                     }
                 }

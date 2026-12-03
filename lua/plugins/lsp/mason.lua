@@ -51,8 +51,6 @@ return {
             automatic_enable = true,
             -- servers for mason to install
             ensure_installed = {
-                "omnisharp",
-                "tinymist",
                 "pylsp",
                 "sqlls",
                 "vtsls",
@@ -64,13 +62,15 @@ return {
                 "lua_ls",
                 "gopls",
                 "clangd",
-                "hyprls",
                 "jsonls",
-                -- "yamlls",
+                "yamlls",
                 "gh_actions_ls",
                 "bashls",
                 "terraformls",
-                "wgsl_analyzer",
+                "helm_ls",
+                "ansiblels",
+                "docker_compose_language_service",
+                "groovyls",
             },
             automatic_installation = true,
         })
@@ -85,7 +85,6 @@ return {
                 "eslint_d",
                 "actionlint",
                 "beautysh",
-                "typstyle",
             },
 
         })
